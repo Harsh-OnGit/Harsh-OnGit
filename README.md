@@ -2,6 +2,7 @@
 
 👋 **Hi, I'm HARSH**
 
+
 Aspiring Software Engineer | Java & Backend
 I'm an engineering student passionate about software development, backend engineering, and building practical solutions to real-world problems. I enjoy turning ideas into functional applications while continuously strengthening my programming fundamentals and problem-solving abilities.
 
